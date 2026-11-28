@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Bhavana\\OneDrive\\Desktop\\mysql-connector-j-26.10.0\\mysql-connector-j-26.10.0.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}
